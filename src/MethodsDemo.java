@@ -20,6 +20,8 @@ public class MethodsDemo {
 	}
 	public static String getData2() {
 		System.out.println("hello world");
+		System.out.println("hello world12");
+		System.out.println("hello world23");
 		return "rahul shetty";
 	}
 
